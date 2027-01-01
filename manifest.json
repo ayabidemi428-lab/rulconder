@@ -1,0 +1,24 @@
+{
+  "id": "/",
+  "name": "RSEEN - Rulconder Student Educational Examination Nation",
+  "short_name": "RSEEN",
+  "description": "Low-data, installable learning and examination platform for Nigerian JSS1–SSS3 students.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f1f7f3",
+  "theme_color": "#075b39",
+  "icons": [
+    {
+      "src": "/assets/file_000000009e009210a5c4a2741a91a7b1.png?v=rseen-logo-20261231-v3",
+      "sizes": "any",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "education",
+    "productivity"
+  ]
+}

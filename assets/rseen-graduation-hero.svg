@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 620" role="img" aria-labelledby="title desc">
+<title id="title">RSEEN Nigerian graduation celebration</title><desc id="desc">Happy Nigerian students in blue graduation gowns celebrating with certificates and the green white green Nigerian flag.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#6eb9ff"/><stop offset="1" stop-color="#eaf4ff"/></linearGradient>
+ <linearGradient id="robe" x2="1" y2="1"><stop stop-color="#0a2a85"/><stop offset="1" stop-color="#071747"/></linearGradient>
+ <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#ffe36b"/><stop offset="1" stop-color="#d99b00"/></linearGradient>
+ <filter id="shadow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="1600" height="620" fill="url(#sky)"/>
+<circle cx="1250" cy="100" r="170" fill="#fff" opacity=".2"/>
+<path d="M0 465Q400 380 800 465T1600 435V620H0Z" fill="#dcecff"/>
+<path d="M1040 95h245v190h-245z" fill="#fff" opacity=".7"/><path d="M1085 95h55v190h-55z" fill="#078b43"/><path d="M1195 95h55v190h-55z" fill="#078b43"/>
+<ellipse cx="830" cy="570" rx="620" ry="35" fill="#092d71" opacity=".18" filter="url(#shadow)"/>
+<!-- back row graduates -->
+<g>
+ <g transform="translate(230 140)"><path d="M-80 230Q-110 90 0 80Q110 90 80 230Z" fill="#7a432b"/><path d="M-120 470Q-115 260-65 235H65Q115 260 120 470Z" fill="#123c9d"/><path d="M-65 235L0 360 65 235" fill="#fff"/><path d="M-115 40L0 0 115 40 0 85Z" fill="#081944"/><path d="M0 85v30" stroke="#e6b51b" stroke-width="7"/><circle cx="0" cy="155" r="57" fill="#8e5639"/><path d="M-60 143Q-35 70 40 100L65 145Q25 125-5 130Q-35 126-60 143" fill="#171313"/><path d="M-20 172q20 20 40 0" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/></g>
+ <g transform="translate(520 125) scale(.9)"><path d="M-120 470Q-115 260-65 235H65Q115 260 120 470Z" fill="#0c328f"/><path d="M-65 235L0 360 65 235" fill="#f6c83b"/><circle cy="155" r="57" fill="#6f3c28"/><path d="M-60 143Q-35 70 40 100L65 145Q25 125-5 130Q-35 126-60 143" fill="#171313"/><path d="M-115 40L0 0 115 40 0 85Z" fill="#081944"/><path d="M-20 172q20 20 40 0" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/></g>
+ <g transform="translate(1330 145) scale(.92)"><path d="M-120 470Q-115 260-65 235H65Q115 260 120 470Z" fill="#123c9d"/><path d="M-65 235L0 360 65 235" fill="#fff"/><circle cy="155" r="57" fill="#8c4d32"/><path d="M-60 143Q-35 70 40 100L65 145Q25 125-5 130Q-35 126-60 143" fill="#171313"/><path d="M-115 40L0 0 115 40 0 85Z" fill="#081944"/><path d="M-20 172q20 20 40 0" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/></g>
+</g>
+<!-- front central graduate -->
+<g transform="translate(900 25)">
+ <path d="M-240 600Q-220 330-145 280H145Q220 330 240 600Z" fill="url(#robe)"/>
+ <path d="M-145 280L0 510 145 280" fill="#fff"/>
+ <path d="M-45 285L0 505 45 285" fill="url(#gold)"/>
+ <circle cy="175" r="105" fill="#8d4b31"/>
+ <path d="M-105 155Q-70 30 55 75L105 155Q65 130 25 137Q-35 120-105 155" fill="#171313"/>
+ <path d="M-155 35L0 -20 155 35 0 100Z" fill="#07163e"/>
+ <path d="M0 100V142" stroke="#edb91d" stroke-width="9"/><circle cy="148" r="11" fill="#edb91d"/>
+ <path d="M-45 200Q0 260 48 200" stroke="#fff" stroke-width="15" fill="none" stroke-linecap="round"/>
+ <path d="M-220 350L-350 165" stroke="#8d4b31" stroke-width="54" stroke-linecap="round"/>
+ <path d="M-350 165L-405 100" stroke="#8d4b31" stroke-width="44" stroke-linecap="round"/>
+ <path d="M-405 100L-430 65" stroke="#8d4b31" stroke-width="22" stroke-linecap="round"/>
+ <path d="M210 350L340 235" stroke="#8d4b31" stroke-width="52" stroke-linecap="round"/>
+ <g transform="translate(370 205) rotate(-14)"><rect x="-65" y="-18" width="130" height="36" rx="7" fill="#fff"/><path d="M-10 -18v36" stroke="#d71f36" stroke-width="8"/><path d="M0 -18q20 -30 40 -5q-20 10-40 5" fill="#d71f36"/></g>
+ <path d="M-100 295Q0 335 100 295" stroke="#edbd28" stroke-width="12" fill="none"/>
+ <rect x="-56" y="370" width="112" height="72" rx="10" fill="#fff" opacity=".94"/><path d="M-32 395h64M-32 412h64" stroke="#0a2d91" stroke-width="7"/><text x="0" y="433" font-size="18" font-family="Arial" font-weight="bold" text-anchor="middle" fill="#0a2d91">RSEEN</text>
+</g>
+<!-- confetti -->
+<g fill="#ffc400"><path d="M130 70l22 7-10 28-22-7z"/><path d="M700 55l18 8-13 28-18-8z"/><path d="M1470 340l20 9-12 26-20-9z"/><circle cx="1110" cy="60" r="10"/><circle cx="380" cy="330" r="8"/></g>
+<g fill="#d91f3d"><path d="M600 120l18 7-12 29-18-7z"/><path d="M1510 120l17 6-11 28-17-6z"/></g>
+</svg>

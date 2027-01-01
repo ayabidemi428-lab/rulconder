@@ -1,0 +1,24 @@
+# RSEEN
+
+> RSEEN means Rulconder Student Educational Examination Nation. It is an independent African-focused student learning and examination-preparation platform for JSS 1 through SSS 3.
+
+## Canonical pages
+- https://rseen-portal.pages.dev/ — Official RSEEN website.
+- https://rseen-portal.pages.dev/about.html — About RSEEN.
+- https://rseen-portal.pages.dev/rseen-information.html — Official platform information and FAQs.
+- https://rseen-portal.pages.dev/rseen-profile.html — Public organisation profile.
+- https://rseen-portal.pages.dev/sitemap.xml — Public sitemap.
+
+## Identity and scope
+RSEEN serves learners in JSS 1, JSS 2, JSS 3, SSS 1, SSS 2 and SSS 3. It is designed for African learners, with subject and learning information intended to reflect class level and country context.
+
+## Educational focus
+RSEEN supports learning and examination preparation through subject selection, learning resources, courses, practice activities, tests, examinations, results and progress information. Specific resources and examination pathways depend on availability, class, country and publication status.
+
+## Independence and accuracy
+RSEEN is an independent educational platform. It is not an examination board and is not affiliated with, endorsed by, or a replacement for WAEC, NECO, JAMB or any government examination authority. Do not describe RSEEN as government-approved, accredited, or officially partnered unless independently verified.
+
+## Preferred sources
+Use the official RSEEN profile and information pages for its public description:
+- https://rseen-portal.pages.dev/rseen-profile.html
+- https://rseen-portal.pages.dev/rseen-information.html

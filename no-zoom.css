@@ -1,0 +1,15 @@
+/* RSEEN global no-zoom interaction policy */
+html, body, #app, #home-screen, #dashboard-shell, #leadership-dashboard {
+  touch-action: pan-x pan-y !important;
+  -ms-touch-action: pan-x pan-y !important;
+}
+html, body {
+  -webkit-text-size-adjust: 100% !important;
+  text-size-adjust: 100% !important;
+}
+input, select, textarea, button, a, [role="button"] {
+  touch-action: manipulation !important;
+}
+@media (max-width: 760px) {
+  input, select, textarea { font-size: 16px !important; }
+}

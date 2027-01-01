@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-labelledby="title desc">
+<title id="title">RSEEN official emblem</title><desc id="desc">Navy blue and gold circular RSEEN educational crest with graduation cap and open book.</desc>
+<defs><path id="topArc" d="M 66,256 A 190,190 0 0,1 446,256"/><path id="bottomArc" d="M 446,256 A 190,190 0 0,1 66,256"/></defs>
+<circle cx="256" cy="256" r="249" fill="#e9ad19"/><circle cx="256" cy="256" r="238" fill="#071d49"/><circle cx="256" cy="256" r="205" fill="#fff" stroke="#e9ad19" stroke-width="7"/>
+<text fill="#fff" font-family="Arial,sans-serif" font-size="26" font-weight="700" letter-spacing="1.8"><textPath href="#topArc" startOffset="50%" text-anchor="middle">RULCONDER STUDENT EDUCATIONAL</textPath></text>
+<text fill="#fff" font-family="Arial,sans-serif" font-size="26" font-weight="700" letter-spacing="3"><textPath href="#bottomArc" startOffset="50%" text-anchor="middle">EXAMINATION NATION</textPath></text>
+<g fill="#e9ad19"><path d="M43 256l8 17 18 2-13 12 4 18-17-9-16 9 3-18-13-12 18-2z"/><path d="M469 256l8 17 18 2-13 12 4 18-17-9-16 9 3-18-13-12 18-2z"/></g>
+<g fill="#071d49"><path d="M256 105 112 151l144 48 144-48z"/><path d="M158 170v43l98 34 98-34v-43l-98 33z"/></g><path d="M260 143l85 14v35" fill="none" stroke="#e9ad19" stroke-width="7" stroke-linecap="round"/><path d="M345 190c-18 0-22 26-10 37l-7 38q17 15 34 0l-7-38c12-11 8-37-10-37" fill="#071d49"/>
+<text x="256" y="292" text-anchor="middle" font-family="Arial,sans-serif" font-size="91" font-weight="900" fill="#071d49">RSEEN</text>
+<path d="M125 311h105m52 0h105" stroke="#071d49" stroke-width="5"/><path d="M256 300l8 16 18 2-13 12 4 18-17-9-17 9 4-18-13-12 18-2z" fill="#e9ad19"/>
+<g fill="none" stroke="#071d49" stroke-width="7" stroke-linejoin="round"><path d="M151 382q56-43 105 2 49-45 105-2l-105 46z"/><path d="M151 382l105 46 105-46M256 384v44"/></g>
+<g fill="#071d49"><path d="M110 393q-15-25-8-47 22 10 27 34zM128 414q-23-17-24-40 25 2 37 24zM150 432q-25-9-35-30 25-6 43 12zM402 393q15-25 8-47-22 10-27 34zM384 414q23-17 24-40-25 2-37 24zM362 432q25-9 35-30-25-6-43 12z"/></g>
+<text x="256" y="465" text-anchor="middle" font-family="Georgia,serif" font-style="italic" font-size="23" font-weight="700" fill="#071d49">Learn • Test • Excel</text>
+</svg>
